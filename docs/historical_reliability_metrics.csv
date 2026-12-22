@@ -1,0 +1,4 @@
+policy,total_count,accepted_count,abstained_count,coverage,abstention_rate,total_correct,total_incorrect,accepted_correct,accepted_incorrect,selective_accuracy,selective_error_rate,incorrect_rejected,correct_rejected,error_detection_rate,false_abstention_rate
+classifier_only,400,400,0,1.0,0.0,298,102,298,102,0.745,0.255,0,0,0.0,0.0
+global_gate,400,348,52,0.87,0.13,298,102,259,89,0.7442528735632183,0.2557471264367816,13,39,0.12745098039215685,0.13087248322147652
+global_class_gate,400,232,168,0.58,0.42,298,102,182,50,0.7844827586206896,0.21551724137931033,52,116,0.5098039215686274,0.38926174496644295
