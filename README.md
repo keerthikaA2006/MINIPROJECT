@@ -702,20 +702,22 @@ The accompanying Springer-style manuscript contains the detailed methodology, ma
 
 ## Author
 
-**Name:** KEERTHIKA A
-**Department:** B.TECH(INFORMATION TECHNOLOGY)
+**Name:** KEERTHIKA A 
+**Department:** B.TECH(INFORMATION TECHNOLOGY) 
 **Institution:** SAVEETHA ENGINEERING COLLEGE 
-**Location:** CHENNAI,TAMILNADU
+**Location:** CHENNAI,TAMILNADU 
 **Email:** keerthikaanbalaganak@gmail.com
 
 ---
 
 ## License
 
-Add an appropriate open-source licence before making the repository public.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
-For a permissive academic software project, the **MIT License** is commonly used. Dataset files and third-party assets remain subject to their original licences.
-
+Note: Third-party datasets, pretrained models, and other
+external resources may be subject to their own licenses
+and usage restrictions.
 ---
 
 ## Acknowledgements
