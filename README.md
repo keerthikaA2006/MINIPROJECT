@@ -473,15 +473,15 @@ reports/mixed_domain_model_comparison.csv
 
 ### Mixed-domain model metrics
 
-![Mixed-domain model metrics](reports/figures/mixed_domain_model_metrics.png)
+<img width="1043" height="507" alt="image" src="https://github.com/user-attachments/assets/8a443dc6-25c1-4022-a92a-28baa848f8ee" />
 
 ### Saved classifier thresholds
 
-![Model thresholds](reports/figures/mixed_domain_model_thresholds.png)
+<img width="1045" height="462" alt="image" src="https://github.com/user-attachments/assets/c82adb53-6b69-4e9a-be74-265abaad2f7f" />
 
 ### Confusion matrices
 
-![Model confusion matrices](reports/figures/mixed_domain_confusion_matrices.png)
+<img width="1046" height="886" alt="image" src="https://github.com/user-attachments/assets/cb8498ec-d567-4f74-8281-92eb5943a21d" />
 
 These figures are generated from the saved comparison CSV rather than manually entered values.
 
