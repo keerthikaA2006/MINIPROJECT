@@ -1,0 +1,72 @@
+{
+  "started_at_utc": "2026-09-13T17:09:20.923020+00:00",
+  "dataset_root": "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA",
+  "status": "complete",
+  "completed_steps": [
+    [
+      "scripts.generate_features",
+      "--protocol",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_cm_protocols\\ASVspoof2019.LA.cm.train.trn.txt",
+      "--audio-dir",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_train\\flac",
+      "--split",
+      "train",
+      "--per-class",
+      "600",
+      "--augment-per-class",
+      "300",
+      "--output",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\train_features.csv"
+    ],
+    [
+      "scripts.generate_features",
+      "--protocol",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_cm_protocols\\ASVspoof2019.LA.cm.dev.trl.txt",
+      "--audio-dir",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_dev\\flac",
+      "--split",
+      "validation",
+      "--per-class",
+      "300",
+      "--augment-per-class",
+      "150",
+      "--output",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\validation_features.csv",
+      "--exclude-csv",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\train_features.csv"
+    ],
+    [
+      "scripts.generate_features",
+      "--protocol",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_cm_protocols\\ASVspoof2019.LA.cm.eval.trl.txt",
+      "--audio-dir",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\raw\\asvspoof2019\\LA\\ASVspoof2019_LA_eval\\flac",
+      "--split",
+      "test",
+      "--per-class",
+      "200",
+      "--augment-per-class",
+      "0",
+      "--output",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\final_test_v2_features.csv",
+      "--exclude-csv",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\train_features.csv",
+      "--exclude-csv",
+      "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\data\\features\\validation_features.csv"
+    ],
+    [
+      "scripts.train_baselines"
+    ],
+    [
+      "scripts.calibrate_reliability"
+    ],
+    [
+      "scripts.evaluate_model",
+      "--waveforms"
+    ],
+    [
+      "scripts.evaluate_robustness"
+    ]
+  ],
+  "finished_at_utc": "2026-09-13T17:17:15.876642+00:00"
+}

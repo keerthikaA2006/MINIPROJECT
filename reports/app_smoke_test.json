@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "model": "models/reliability_model_v3.joblib",
+  "recording": "LA_E_2470053",
+  "checks": [
+    "real model loaded",
+    "real FLAC decoded",
+    "reliability inference rendered",
+    "feature explanations rendered",
+    "segment scores rendered"
+  ]
+}

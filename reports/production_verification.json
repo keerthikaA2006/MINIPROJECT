@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "bundle_version": 2,
+  "feature_count": 39,
+  "classifier_unchanged_by_calibration": true,
+  "original_bundle_entries_preserved": true,
+  "thresholds": {
+    "global": 9.490223983554538,
+    "stability": 0.5204228410028058,
+    "bonafide": 9.680422671680292,
+    "spoof": 9.422732180821082
+  },
+  "stability_pairs": 300,
+  "split_counts": {
+    "train_features": 1800,
+    "validation_features": 900,
+    "final_test_v2_features": 400
+  },
+  "splits_disjoint": true,
+  "reports_finite": true,
+  "app_initial_render": true,
+  "app_real_audio_checks": [
+    {
+      "recording": "LA_E_2470053",
+      "final_decision": "Likely Bonafide",
+      "rendered_without_error": true
+    },
+    {
+      "recording": "LA_E_6378612",
+      "final_decision": "Likely Spoof",
+      "rendered_without_error": true
+    },
+    {
+      "recording": "LA_E_4133415",
+      "final_decision": "Uncertain",
+      "rendered_without_error": true
+    }
+  ],
+  "artifacts": {
+    "models/best_model.joblib": {
+      "bytes": 30715,
+      "sha256": "f8e00e06f70a549bca60908fd9ab288c2fa936ed1d1060f0ad203826fecb23b1"
+    },
+    "models/reliability_model_v2.joblib": {
+      "bytes": 71492,
+      "sha256": "e668792db6084f0512002546529a65e98a02ae594e2523a78768f4cd9a14e9a6"
+    },
+    "reports/validation_metrics.csv": {
+      "bytes": 402,
+      "sha256": "84a22a614315f1923f51aab6cae2a1b6bfc992fd1045bcec956f54642ad21b89"
+    },
+    "reports/test_metrics.csv": {
+      "bytes": 157,
+      "sha256": "742e1c75d83019b6d82c61ee6dab51af8a1d43b1cf8a2ef9c0ac16fbe158222c"
+    },
+    "reports/test_predictions.csv": {
+      "bytes": 15241,
+      "sha256": "8b5886403b02a1adc610ef54076777e0af10c4128c2ac2cdaebb4e292a6cada9"
+    },
+    "reports/reliability_metrics.csv": {
+      "bytes": 606,
+      "sha256": "7ef9f05e9f07f10f11dbefafb070454fe5af86a1091f9e7e3380b05b0d12ed3b"
+    },
+    "reports/reliability_decisions.csv": {
+      "bytes": 59483,
+      "sha256": "f1b543efef587205ff9302093ae31a28562f2d9e61e1748769364bb1f7b4d381"
+    },
+    "reports/stability_calibration_v2.csv": {
+      "bytes": 22566,
+      "sha256": "8293d22b23811fe59199f7fa8056a67e3b07e814570d985016d9fabd446852c7"
+    },
+    "reports/waveform_test_metrics.csv": {
+      "bytes": 157,
+      "sha256": "742e1c75d83019b6d82c61ee6dab51af8a1d43b1cf8a2ef9c0ac16fbe158222c"
+    },
+    "reports/waveform_test_predictions.csv": {
+      "bytes": 74856,
+      "sha256": "1e3d9bce2995f1f629c1369ad800b36deb9ffe2cdaf685f74f0b89fd4bf713f0"
+    },
+    "reports/waveform_reliability_metrics.csv": {
+      "bytes": 751,
+      "sha256": "bf719e4ef50d3c15d913278f9952b9fc505374cb43d0393690471f80e5b6cfbe"
+    },
+    "reports/robustness_metrics.csv": {
+      "bytes": 302,
+      "sha256": "747c1907e1bcbb2f0cb7e44f861c0ecaa41187d7832a2e86b18402fb813b884a"
+    },
+    "reports/robustness_predictions.csv": {
+      "bytes": 35363,
+      "sha256": "3aa9ab7b6118dc9b9d3704ed52d4496a73194681566dfc5061f6b122ac305f14"
+    }
+  }
+}

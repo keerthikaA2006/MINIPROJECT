@@ -1,0 +1,5 @@
+policy,total_count,accepted_count,abstained_count,coverage,abstention_rate,total_correct,total_incorrect,accepted_correct,accepted_incorrect,selective_accuracy,selective_error_rate,incorrect_rejected,correct_rejected,error_detection_rate,false_abstention_rate
+classifier_only,400,400,0,1.0,0.0,326,74,326,74,0.815,0.185,0,0,0.0,0.0
+global_gate,400,368,32,0.92,0.08,326,74,300,68,0.8152173913043478,0.18478260869565216,6,26,0.08108108108108109,0.07975460122699386
+global_class_gate,400,288,112,0.72,0.28,326,74,246,42,0.8541666666666666,0.14583333333333334,32,80,0.43243243243243246,0.24539877300613497
+full_waveform_gate,400,279,121,0.6975,0.3025,326,74,240,39,0.8602150537634409,0.13978494623655913,35,86,0.47297297297297297,0.26380368098159507

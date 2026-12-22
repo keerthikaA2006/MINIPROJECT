@@ -1,0 +1,363 @@
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.extract_dataset_features --dataset-root data/raw/asvspoof2019/LA --partition train --per-class 600 --attack-ids A01 A02 A03 A04 A05 A06 --output data/features/train_clean_features.csv
+Successful 10: bonafide=10, spoof=0, failed=0
+Successful 20: bonafide=20, spoof=0, failed=0
+Successful 30: bonafide=30, spoof=0, failed=0
+Successful 40: bonafide=40, spoof=0, failed=0
+Successful 50: bonafide=50, spoof=0, failed=0
+Successful 60: bonafide=60, spoof=0, failed=0
+Successful 70: bonafide=70, spoof=0, failed=0
+Successful 80: bonafide=80, spoof=0, failed=0
+Successful 90: bonafide=90, spoof=0, failed=0
+Successful 100: bonafide=100, spoof=0, failed=0
+Successful 110: bonafide=110, spoof=0, failed=0
+Successful 120: bonafide=120, spoof=0, failed=0
+Successful 130: bonafide=130, spoof=0, failed=0
+Successful 140: bonafide=140, spoof=0, failed=0
+Successful 150: bonafide=150, spoof=0, failed=0
+Successful 160: bonafide=160, spoof=0, failed=0
+Successful 170: bonafide=170, spoof=0, failed=0
+Successful 180: bonafide=180, spoof=0, failed=0
+Successful 190: bonafide=190, spoof=0, failed=0
+Successful 200: bonafide=200, spoof=0, failed=0
+Successful 210: bonafide=210, spoof=0, failed=0
+Successful 220: bonafide=220, spoof=0, failed=0
+Successful 230: bonafide=230, spoof=0, failed=0
+Successful 240: bonafide=240, spoof=0, failed=0
+Successful 250: bonafide=250, spoof=0, failed=0
+Successful 260: bonafide=260, spoof=0, failed=0
+Successful 270: bonafide=270, spoof=0, failed=0
+Successful 280: bonafide=280, spoof=0, failed=0
+Successful 290: bonafide=290, spoof=0, failed=0
+Successful 300: bonafide=300, spoof=0, failed=0
+Successful 310: bonafide=310, spoof=0, failed=0
+Successful 320: bonafide=320, spoof=0, failed=0
+Successful 330: bonafide=330, spoof=0, failed=0
+Successful 340: bonafide=340, spoof=0, failed=0
+Successful 350: bonafide=350, spoof=0, failed=0
+Successful 360: bonafide=360, spoof=0, failed=0
+Successful 370: bonafide=370, spoof=0, failed=0
+Successful 380: bonafide=380, spoof=0, failed=0
+Successful 390: bonafide=390, spoof=0, failed=0
+Successful 400: bonafide=400, spoof=0, failed=0
+Successful 410: bonafide=410, spoof=0, failed=0
+Successful 420: bonafide=420, spoof=0, failed=0
+Successful 430: bonafide=430, spoof=0, failed=0
+Successful 440: bonafide=440, spoof=0, failed=0
+Successful 450: bonafide=450, spoof=0, failed=0
+Successful 460: bonafide=460, spoof=0, failed=0
+Successful 470: bonafide=470, spoof=0, failed=0
+Successful 480: bonafide=480, spoof=0, failed=0
+Successful 490: bonafide=490, spoof=0, failed=0
+Successful 500: bonafide=500, spoof=0, failed=0
+Successful 510: bonafide=510, spoof=0, failed=0
+Successful 520: bonafide=520, spoof=0, failed=0
+Successful 530: bonafide=530, spoof=0, failed=0
+Successful 540: bonafide=540, spoof=0, failed=0
+Successful 550: bonafide=550, spoof=0, failed=0
+Successful 560: bonafide=560, spoof=0, failed=0
+Successful 570: bonafide=570, spoof=0, failed=0
+Successful 580: bonafide=580, spoof=0, failed=0
+Successful 590: bonafide=590, spoof=0, failed=0
+Successful 600: bonafide=600, spoof=0, failed=0
+Successful 610: bonafide=600, spoof=10, failed=0
+Successful 620: bonafide=600, spoof=20, failed=0
+Successful 630: bonafide=600, spoof=30, failed=0
+Successful 640: bonafide=600, spoof=40, failed=0
+Successful 650: bonafide=600, spoof=50, failed=0
+Successful 660: bonafide=600, spoof=60, failed=0
+Successful 670: bonafide=600, spoof=70, failed=0
+Successful 680: bonafide=600, spoof=80, failed=0
+Successful 690: bonafide=600, spoof=90, failed=0
+Successful 700: bonafide=600, spoof=100, failed=0
+Successful 710: bonafide=600, spoof=110, failed=0
+Successful 720: bonafide=600, spoof=120, failed=0
+Successful 730: bonafide=600, spoof=130, failed=0
+Successful 740: bonafide=600, spoof=140, failed=0
+Successful 750: bonafide=600, spoof=150, failed=0
+Successful 760: bonafide=600, spoof=160, failed=0
+Successful 770: bonafide=600, spoof=170, failed=0
+Successful 780: bonafide=600, spoof=180, failed=0
+Successful 790: bonafide=600, spoof=190, failed=0
+Successful 800: bonafide=600, spoof=200, failed=0
+Successful 810: bonafide=600, spoof=210, failed=0
+Successful 820: bonafide=600, spoof=220, failed=0
+Successful 830: bonafide=600, spoof=230, failed=0
+Successful 840: bonafide=600, spoof=240, failed=0
+Successful 850: bonafide=600, spoof=250, failed=0
+Successful 860: bonafide=600, spoof=260, failed=0
+Successful 870: bonafide=600, spoof=270, failed=0
+Successful 880: bonafide=600, spoof=280, failed=0
+Successful 890: bonafide=600, spoof=290, failed=0
+Successful 900: bonafide=600, spoof=300, failed=0
+Successful 910: bonafide=600, spoof=310, failed=0
+Successful 920: bonafide=600, spoof=320, failed=0
+Successful 930: bonafide=600, spoof=330, failed=0
+Successful 940: bonafide=600, spoof=340, failed=0
+Successful 950: bonafide=600, spoof=350, failed=0
+Successful 960: bonafide=600, spoof=360, failed=0
+Successful 970: bonafide=600, spoof=370, failed=0
+Successful 980: bonafide=600, spoof=380, failed=0
+Successful 990: bonafide=600, spoof=390, failed=0
+Successful 1000: bonafide=600, spoof=400, failed=0
+Successful 1010: bonafide=600, spoof=410, failed=0
+Successful 1020: bonafide=600, spoof=420, failed=0
+Successful 1030: bonafide=600, spoof=430, failed=0
+Successful 1040: bonafide=600, spoof=440, failed=0
+Successful 1050: bonafide=600, spoof=450, failed=0
+Successful 1060: bonafide=600, spoof=460, failed=0
+Successful 1070: bonafide=600, spoof=470, failed=0
+Successful 1080: bonafide=600, spoof=480, failed=0
+Successful 1090: bonafide=600, spoof=490, failed=0
+Successful 1100: bonafide=600, spoof=500, failed=0
+Successful 1110: bonafide=600, spoof=510, failed=0
+Successful 1120: bonafide=600, spoof=520, failed=0
+Successful 1130: bonafide=600, spoof=530, failed=0
+Successful 1140: bonafide=600, spoof=540, failed=0
+Successful 1150: bonafide=600, spoof=550, failed=0
+Successful 1160: bonafide=600, spoof=560, failed=0
+Successful 1170: bonafide=600, spoof=570, failed=0
+Successful 1180: bonafide=600, spoof=580, failed=0
+Successful 1190: bonafide=600, spoof=590, failed=0
+Successful 1200: bonafide=600, spoof=600, failed=0
+Success: bonafide=600, spoof=600; failed=0
+Wrote 1200 validated rows to data/features/train_clean_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.extract_dataset_features --dataset-root data/raw/asvspoof2019/LA --partition dev --per-class 300 --attack-ids A01 A02 A03 A04 A05 A06 --exclude-csv data/features/train_clean_features.csv --output data/features/validation_clean_features.csv
+Successful 10: bonafide=10, spoof=0, failed=0
+Successful 20: bonafide=20, spoof=0, failed=0
+Successful 30: bonafide=30, spoof=0, failed=0
+Successful 40: bonafide=40, spoof=0, failed=0
+Successful 50: bonafide=50, spoof=0, failed=0
+Successful 60: bonafide=60, spoof=0, failed=0
+Successful 70: bonafide=70, spoof=0, failed=0
+Successful 80: bonafide=80, spoof=0, failed=0
+Successful 90: bonafide=90, spoof=0, failed=0
+Successful 100: bonafide=100, spoof=0, failed=0
+Successful 110: bonafide=110, spoof=0, failed=0
+Successful 120: bonafide=120, spoof=0, failed=0
+Successful 130: bonafide=130, spoof=0, failed=0
+Successful 140: bonafide=140, spoof=0, failed=0
+Successful 150: bonafide=150, spoof=0, failed=0
+Successful 160: bonafide=160, spoof=0, failed=0
+Successful 170: bonafide=170, spoof=0, failed=0
+Successful 180: bonafide=180, spoof=0, failed=0
+Successful 190: bonafide=190, spoof=0, failed=0
+Successful 200: bonafide=200, spoof=0, failed=0
+Successful 210: bonafide=210, spoof=0, failed=0
+Successful 220: bonafide=220, spoof=0, failed=0
+Successful 230: bonafide=230, spoof=0, failed=0
+Successful 240: bonafide=240, spoof=0, failed=0
+Successful 250: bonafide=250, spoof=0, failed=0
+Successful 260: bonafide=260, spoof=0, failed=0
+Successful 270: bonafide=270, spoof=0, failed=0
+Successful 280: bonafide=280, spoof=0, failed=0
+Successful 290: bonafide=290, spoof=0, failed=0
+Successful 300: bonafide=300, spoof=0, failed=0
+Successful 310: bonafide=300, spoof=10, failed=0
+Successful 320: bonafide=300, spoof=20, failed=0
+Successful 330: bonafide=300, spoof=30, failed=0
+Successful 340: bonafide=300, spoof=40, failed=0
+Successful 350: bonafide=300, spoof=50, failed=0
+Successful 360: bonafide=300, spoof=60, failed=0
+Successful 370: bonafide=300, spoof=70, failed=0
+Successful 380: bonafide=300, spoof=80, failed=0
+Successful 390: bonafide=300, spoof=90, failed=0
+Successful 400: bonafide=300, spoof=100, failed=0
+Successful 410: bonafide=300, spoof=110, failed=0
+Successful 420: bonafide=300, spoof=120, failed=0
+Successful 430: bonafide=300, spoof=130, failed=0
+Successful 440: bonafide=300, spoof=140, failed=0
+Successful 450: bonafide=300, spoof=150, failed=0
+Successful 460: bonafide=300, spoof=160, failed=0
+Successful 470: bonafide=300, spoof=170, failed=0
+Successful 480: bonafide=300, spoof=180, failed=0
+Successful 490: bonafide=300, spoof=190, failed=0
+Successful 500: bonafide=300, spoof=200, failed=0
+Successful 510: bonafide=300, spoof=210, failed=0
+Successful 520: bonafide=300, spoof=220, failed=0
+Successful 530: bonafide=300, spoof=230, failed=0
+Successful 540: bonafide=300, spoof=240, failed=0
+Successful 550: bonafide=300, spoof=250, failed=0
+Successful 560: bonafide=300, spoof=260, failed=0
+Successful 570: bonafide=300, spoof=270, failed=0
+Successful 580: bonafide=300, spoof=280, failed=0
+Successful 590: bonafide=300, spoof=290, failed=0
+Successful 600: bonafide=300, spoof=300, failed=0
+Success: bonafide=300, spoof=300; failed=0
+Wrote 600 validated rows to data/features/validation_clean_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.generate_noise_features --clean-csv data/features/train_clean_features.csv --per-class 300 --snr-db 20 --seed 42 --output data/features/train_noise_20db_features.csv
+Generated 10/600 matched noisy recordings
+Generated 20/600 matched noisy recordings
+Generated 30/600 matched noisy recordings
+Generated 40/600 matched noisy recordings
+Generated 50/600 matched noisy recordings
+Generated 60/600 matched noisy recordings
+Generated 70/600 matched noisy recordings
+Generated 80/600 matched noisy recordings
+Generated 90/600 matched noisy recordings
+Generated 100/600 matched noisy recordings
+Generated 110/600 matched noisy recordings
+Generated 120/600 matched noisy recordings
+Generated 130/600 matched noisy recordings
+Generated 140/600 matched noisy recordings
+Generated 150/600 matched noisy recordings
+Generated 160/600 matched noisy recordings
+Generated 170/600 matched noisy recordings
+Generated 180/600 matched noisy recordings
+Generated 190/600 matched noisy recordings
+Generated 200/600 matched noisy recordings
+Generated 210/600 matched noisy recordings
+Generated 220/600 matched noisy recordings
+Generated 230/600 matched noisy recordings
+Generated 240/600 matched noisy recordings
+Generated 250/600 matched noisy recordings
+Generated 260/600 matched noisy recordings
+Generated 270/600 matched noisy recordings
+Generated 280/600 matched noisy recordings
+Generated 290/600 matched noisy recordings
+Generated 300/600 matched noisy recordings
+Generated 310/600 matched noisy recordings
+Generated 320/600 matched noisy recordings
+Generated 330/600 matched noisy recordings
+Generated 340/600 matched noisy recordings
+Generated 350/600 matched noisy recordings
+Generated 360/600 matched noisy recordings
+Generated 370/600 matched noisy recordings
+Generated 380/600 matched noisy recordings
+Generated 390/600 matched noisy recordings
+Generated 400/600 matched noisy recordings
+Generated 410/600 matched noisy recordings
+Generated 420/600 matched noisy recordings
+Generated 430/600 matched noisy recordings
+Generated 440/600 matched noisy recordings
+Generated 450/600 matched noisy recordings
+Generated 460/600 matched noisy recordings
+Generated 470/600 matched noisy recordings
+Generated 480/600 matched noisy recordings
+Generated 490/600 matched noisy recordings
+Generated 500/600 matched noisy recordings
+Generated 510/600 matched noisy recordings
+Generated 520/600 matched noisy recordings
+Generated 530/600 matched noisy recordings
+Generated 540/600 matched noisy recordings
+Generated 550/600 matched noisy recordings
+Generated 560/600 matched noisy recordings
+Generated 570/600 matched noisy recordings
+Generated 580/600 matched noisy recordings
+Generated 590/600 matched noisy recordings
+Generated 600/600 matched noisy recordings
+Wrote 600 matched noisy feature rows to data/features/train_noise_20db_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.generate_noise_features --clean-csv data/features/validation_clean_features.csv --per-class 150 --snr-db 20 --seed 42 --output data/features/validation_noise_20db_features.csv
+Generated 10/300 matched noisy recordings
+Generated 20/300 matched noisy recordings
+Generated 30/300 matched noisy recordings
+Generated 40/300 matched noisy recordings
+Generated 50/300 matched noisy recordings
+Generated 60/300 matched noisy recordings
+Generated 70/300 matched noisy recordings
+Generated 80/300 matched noisy recordings
+Generated 90/300 matched noisy recordings
+Generated 100/300 matched noisy recordings
+Generated 110/300 matched noisy recordings
+Generated 120/300 matched noisy recordings
+Generated 130/300 matched noisy recordings
+Generated 140/300 matched noisy recordings
+Generated 150/300 matched noisy recordings
+Generated 160/300 matched noisy recordings
+Generated 170/300 matched noisy recordings
+Generated 180/300 matched noisy recordings
+Generated 190/300 matched noisy recordings
+Generated 200/300 matched noisy recordings
+Generated 210/300 matched noisy recordings
+Generated 220/300 matched noisy recordings
+Generated 230/300 matched noisy recordings
+Generated 240/300 matched noisy recordings
+Generated 250/300 matched noisy recordings
+Generated 260/300 matched noisy recordings
+Generated 270/300 matched noisy recordings
+Generated 280/300 matched noisy recordings
+Generated 290/300 matched noisy recordings
+Generated 300/300 matched noisy recordings
+Wrote 300 matched noisy feature rows to data/features/validation_noise_20db_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.combine_feature_sets --inputs data/features/train_clean_features.csv data/features/train_noise_20db_features.csv --output data/features/train_features.csv --overwrite
+Wrote 1800 combined rows to data/features/train_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.combine_feature_sets --inputs data/features/validation_clean_features.csv data/features/validation_noise_20db_features.csv --output data/features/validation_features.csv --overwrite
+Wrote 900 combined rows to data/features/validation_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.extract_dataset_features --dataset-root data/raw/asvspoof2019/LA --partition eval --per-class 200 --attack-ids A07 A08 A09 A10 A11 A12 A13 A14 A15 A16 A17 A18 A19 --exclude-csv data/features/train_features.csv --exclude-csv data/features/validation_features.csv --output data/features/final_test_v2_features.csv --overwrite
+Successful 10: bonafide=10, spoof=0, failed=0
+Successful 20: bonafide=20, spoof=0, failed=0
+Successful 30: bonafide=30, spoof=0, failed=0
+Successful 40: bonafide=40, spoof=0, failed=0
+Successful 50: bonafide=50, spoof=0, failed=0
+Successful 60: bonafide=60, spoof=0, failed=0
+Successful 70: bonafide=70, spoof=0, failed=0
+Successful 80: bonafide=80, spoof=0, failed=0
+Successful 90: bonafide=90, spoof=0, failed=0
+Successful 100: bonafide=100, spoof=0, failed=0
+Successful 110: bonafide=110, spoof=0, failed=0
+Successful 120: bonafide=120, spoof=0, failed=0
+Successful 130: bonafide=130, spoof=0, failed=0
+Successful 140: bonafide=140, spoof=0, failed=0
+Successful 150: bonafide=150, spoof=0, failed=0
+Successful 160: bonafide=160, spoof=0, failed=0
+Successful 170: bonafide=170, spoof=0, failed=0
+Successful 180: bonafide=180, spoof=0, failed=0
+Successful 190: bonafide=190, spoof=0, failed=0
+Successful 200: bonafide=200, spoof=0, failed=0
+Successful 210: bonafide=200, spoof=10, failed=0
+Successful 220: bonafide=200, spoof=20, failed=0
+Successful 230: bonafide=200, spoof=30, failed=0
+Successful 240: bonafide=200, spoof=40, failed=0
+Successful 250: bonafide=200, spoof=50, failed=0
+Successful 260: bonafide=200, spoof=60, failed=0
+Successful 270: bonafide=200, spoof=70, failed=0
+Successful 280: bonafide=200, spoof=80, failed=0
+Successful 290: bonafide=200, spoof=90, failed=0
+Successful 300: bonafide=200, spoof=100, failed=0
+Successful 310: bonafide=200, spoof=110, failed=0
+Successful 320: bonafide=200, spoof=120, failed=0
+Successful 330: bonafide=200, spoof=130, failed=0
+Successful 340: bonafide=200, spoof=140, failed=0
+Successful 350: bonafide=200, spoof=150, failed=0
+Successful 360: bonafide=200, spoof=160, failed=0
+Successful 370: bonafide=200, spoof=170, failed=0
+Successful 380: bonafide=200, spoof=180, failed=0
+Successful 390: bonafide=200, spoof=190, failed=0
+Successful 400: bonafide=200, spoof=200, failed=0
+Success: bonafide=200, spoof=200; failed=0
+Wrote 400 validated rows to data/features/final_test_v2_features.csv
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.train_baselines --overwrite
+              model  threshold  accuracy  precision   recall       f1  roc_auc      eer  tn  fp  fn  tp
+logistic_regression   0.446927  0.911111   0.918552 0.902222 0.910314 0.963398 0.093333 414  36  44 406
+      random_forest   0.443333  0.896667   0.888889 0.906667 0.897690 0.961704 0.105556 399  51  42 408
+Selected: logistic_regression
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.calibrate_reliability --clean-validation-csv data/features/validation_clean_features.csv --noisy-validation-csv data/features/validation_noise_20db_features.csv --overwrite
+Training total: 1800; bonafide: 900; spoof: 900
+Validation total: 900; bonafide: 450; spoof: 450
+Global threshold: 9.490224; quantile: 0.95
+Stability matched-pair count: 300
+Stability threshold: 0.520423; quantile: 0.95
+Bonafide threshold: 9.680423
+Spoof threshold: 9.422732
+Class-domain quantile: 0.95; bundle version: 2
+Output path: models/reliability_model_v2.joblib
+Classifier was not retrained; original bundle unchanged.
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.evaluate_model --overwrite
+ accuracy  precision  recall       f1  roc_auc   eer  tn  fp  fn  tp
+    0.815   0.862069    0.75 0.802139 0.885225 0.185 176  24  50 150
+
+COMMAND: 'C:\mini project\Voice_Deepfake_Detection_Reconstructed\.venv\Scripts\python.exe' -m scripts.evaluate_reliability --overwrite
+Perturbation stability is not evaluated from feature CSVs.
+           policy  total_count  accepted_count  abstained_count  coverage  abstention_rate  total_correct  total_incorrect  accepted_correct  accepted_incorrect  selective_accuracy  selective_error_rate  incorrect_rejected  correct_rejected  error_detection_rate  false_abstention_rate
+  classifier_only          400             400                0      1.00             0.00            326               74               326                  74            0.815000              0.185000                   0                 0              0.000000               0.000000
+      global_gate          400             368               32      0.92             0.08            326               74               300                  68            0.815217              0.184783                   6                26              0.081081               0.079755
+global_class_gate          400             288              112      0.72             0.28            326               74               246                  42            0.854167              0.145833                  32                80              0.432432               0.245399

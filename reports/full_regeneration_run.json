@@ -1,0 +1,203 @@
+{
+  "elapsed_seconds": 144.0313901901245,
+  "stages": [
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.extract_dataset_features",
+        "--dataset-root",
+        "data/raw/asvspoof2019/LA",
+        "--partition",
+        "train",
+        "--per-class",
+        "600",
+        "--attack-ids",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "--output",
+        "data/features/train_clean_features.csv"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 40.41618990898132
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.extract_dataset_features",
+        "--dataset-root",
+        "data/raw/asvspoof2019/LA",
+        "--partition",
+        "dev",
+        "--per-class",
+        "300",
+        "--attack-ids",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "--exclude-csv",
+        "data/features/train_clean_features.csv",
+        "--output",
+        "data/features/validation_clean_features.csv"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 22.800169467926025
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.generate_noise_features",
+        "--clean-csv",
+        "data/features/train_clean_features.csv",
+        "--per-class",
+        "300",
+        "--snr-db",
+        "20",
+        "--seed",
+        "42",
+        "--output",
+        "data/features/train_noise_20db_features.csv"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 28.5008647441864
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.generate_noise_features",
+        "--clean-csv",
+        "data/features/validation_clean_features.csv",
+        "--per-class",
+        "150",
+        "--snr-db",
+        "20",
+        "--seed",
+        "42",
+        "--output",
+        "data/features/validation_noise_20db_features.csv"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 16.530635833740234
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.combine_feature_sets",
+        "--inputs",
+        "data/features/train_clean_features.csv",
+        "data/features/train_noise_20db_features.csv",
+        "--output",
+        "data/features/train_features.csv",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.9801421165466309
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.combine_feature_sets",
+        "--inputs",
+        "data/features/validation_clean_features.csv",
+        "data/features/validation_noise_20db_features.csv",
+        "--output",
+        "data/features/validation_features.csv",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.8312416076660156
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.extract_dataset_features",
+        "--dataset-root",
+        "data/raw/asvspoof2019/LA",
+        "--partition",
+        "eval",
+        "--per-class",
+        "200",
+        "--attack-ids",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18",
+        "A19",
+        "--exclude-csv",
+        "data/features/train_features.csv",
+        "--exclude-csv",
+        "data/features/validation_features.csv",
+        "--output",
+        "data/features/final_test_v2_features.csv",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 23.04696822166443
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.train_baselines",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.8760125637054443
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.calibrate_reliability",
+        "--clean-validation-csv",
+        "data/features/validation_clean_features.csv",
+        "--noisy-validation-csv",
+        "data/features/validation_noise_20db_features.csv",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.673206329345703
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.evaluate_model",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.5892889499664307
+    },
+    {
+      "command": [
+        "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.evaluate_reliability",
+        "--overwrite"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.7733581066131592
+    }
+  ]
+}

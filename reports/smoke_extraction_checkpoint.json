@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\mini project\\Voice_Deepfake_Detection_Reconstructed\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.extract_dataset_features",
+    "--dataset-root",
+    "data/raw/asvspoof2019/LA",
+    "--partition",
+    "train",
+    "--per-class",
+    "2",
+    "--output",
+    "data/features/smoke_train_features.csv"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 5.182121599998936,
+  "stdout": "Success: bonafide=2, spoof=2; failed=0\nWrote 4 validated rows to data/features/smoke_train_features.csv\n",
+  "stderr": ""
+}

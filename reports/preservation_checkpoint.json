@@ -1,0 +1,88 @@
+{
+  "preserved_artifacts": {
+    "reports/app_smoke_test.json": {
+      "bytes": 289,
+      "sha256": "a6b1eb3219b2734e604a185828cfa6802ccae45f574af7052e74d07344cb8a3f",
+      "unchanged": true
+    },
+    "reports/rebuild_run.json": {
+      "bytes": 2740,
+      "sha256": "337f96f3d92f5384a307e916c2f251a37650df01ff4d922ba34e57463e685ea5",
+      "unchanged": true
+    },
+    "reports/reliability_metrics.csv": {
+      "bytes": 606,
+      "sha256": "3a231444cab99b025f239bf2f497cef7514cb86d8eda19e68cf2b3922eff1185",
+      "unchanged": true
+    },
+    "reports/reliability_metrics_rebuilt.csv": {
+      "bytes": 776,
+      "sha256": "41adc953fbe51fa194ed17b213391d9e21915d691739d0afdb42f9e30099d044",
+      "unchanged": true
+    },
+    "reports/robustness_metrics.csv": {
+      "bytes": 291,
+      "sha256": "a708e41db30cccc8fb181a18a90da1916c6b346d3cff136b6106d25ba23ad137",
+      "unchanged": true
+    },
+    "reports/robustness_predictions.csv": {
+      "bytes": 35387,
+      "sha256": "67281dd5dffda71d77779491cfdeac214adafd098e5e2db4ed0408e7016df4fc",
+      "unchanged": true
+    },
+    "reports/stability_calibration.csv": {
+      "bytes": 67628,
+      "sha256": "b45cf2df2ca2362524fb0caf430edb17752733367745664749f5ee4383405878",
+      "unchanged": true
+    },
+    "reports/test_metrics.csv": {
+      "bytes": 145,
+      "sha256": "f189be1b84da6fbbe6dec3a3ef0b52016fd9ab96c8bf8d84abd38d313484d470",
+      "unchanged": true
+    },
+    "reports/test_predictions.csv": {
+      "bytes": 105407,
+      "sha256": "4a75d212a99a81e3a1539e94c1de62c1063f495d13fdb905c5fe794408acf351",
+      "unchanged": true
+    },
+    "reports/validation_metrics.csv": {
+      "bytes": 342,
+      "sha256": "58373d55346d85e977f47e7bb171f992588cbf44fd17d8c02542f4401aa6d412",
+      "unchanged": true
+    },
+    "models/best_model.joblib": {
+      "bytes": 30715,
+      "sha256": "f8219691940be40dee6f96986b4a38557e67a931c41214d988f52de084468550",
+      "unchanged": true
+    },
+    "models/reliability_model_v3.joblib": {
+      "bytes": 71414,
+      "sha256": "e2aacd87a8d0abdd90f3690794484073d98d935f70c06c13cb232607ba300622",
+      "unchanged": true
+    },
+    "data/features/final_test_v2_features.csv": {
+      "bytes": 375650,
+      "sha256": "754cd302fd2533537379c04e5fa95cbc8a9a60b14e6d738413953a66798b7377",
+      "unchanged": true
+    },
+    "data/features/train_features.csv": {
+      "bytes": 1694374,
+      "sha256": "384eadea816dd77193d0a15e8416368fc76140eaf90b4ea25fae4abb10f9704d",
+      "unchanged": true
+    },
+    "data/features/validation_features.csv": {
+      "bytes": 850534,
+      "sha256": "9e2a2928a2cc67aa9cc98e239ae97c3bae0ffcc62906cd5ca61e7fa6e39c2d50",
+      "unchanged": true
+    },
+    "docs_Springer_Manuscript.docx": {
+      "bytes": 140161,
+      "sha256": "37dc8fd810b0e8e635d20cbd17a8dccc44b06714faa7391886aeaf26b6faabcd",
+      "unchanged": true
+    }
+  },
+  "dataset_metadata_unchanged": true,
+  "dataset_metadata_sha256": "5942fb7d413a154eb3ba5602b6584af0169e89e4d847902192c1d95cac82a590",
+  "best_model_loads": true,
+  "v2_model_exists": false
+}

@@ -1,0 +1,10 @@
+{
+  "/_stcore/health": {
+    "status": 200,
+    "healthy": true
+  },
+  "/": {
+    "status": 200,
+    "healthy": true
+  }
+}
